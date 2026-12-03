@@ -56,3 +56,13 @@ In fondo alla descrizione di 27 schede Extrasound dei prodotti di Fabrizio c'è 
 
 ## Galleria a schermo intero
 In `site.js` (v7) ogni scheda prodotto con `.pp-hero` apre una galleria a schermo intero al clic su una foto: frecce, tasti ← → ed Esc, scorrimento col dito, scorrimento verso il basso per chiudere. Prende da sola le foto di `.pp-hero .ph img` e `.gallery .ph img`, nell'ordine della pagina: sulle schede nuove non serve fare niente. Stili in `craft.css` (v26), sezione "galleria a schermo intero".
+
+## Registro dei contatti e dei preventivi
+Per misurare nel tempo quanto rende il sito. Niente nomi né dati personali: solo data, prodotto, pagina di partenza e com'è andata.
+
+| Data | Richiesta | Pagina di partenza (GoatCounter) | Come ci ha trovati | Esito |
+|---|---|---|---|---|
+| 30/11–03/12/2026 | Preventivo stand su misura | mobile-hifi-elegant.html (clic email o WhatsApp) | da chiedere | in corso |
+| 30/11–03/12/2026 | Preventivo mobile su misura | mobile-hifi-elegant.html (clic email o WhatsApp) | da chiedere | in corso |
+
+Nota del 03/12/2026: sono i primi due contatti arrivati dal sito. Tutti e due i clic sono partiti dalla scheda Elegant, che quella settimana aveva 3 visite: 2 arrivate dal link in fondo alle schede di extrasound.it e 1 dalla pagina mobili hi-fi. Non si può dire con certezza quale clic corrisponda a quale richiesta.
